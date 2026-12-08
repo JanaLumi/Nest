@@ -81,5 +81,5 @@ Early concept and specification stage. Core AST-to-accordion layout and bidirect
   - [BlackBox](https://marketplace.visualstudio.com/items?itemName=Blackboxapp.blackbox)
   - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 - [Amila Sampath: How to make full graphical code map with full Code Map Visual Studio (youtube)](https://www.youtube.com/watch?v=649qbIkBd-I)
-
+- [Visual Plan: https://www.builder.io/](https://www.builder.io/blog/claude-code-plan)
 
