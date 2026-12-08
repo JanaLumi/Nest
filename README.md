@@ -73,7 +73,12 @@ Early concept and specification stage. Core AST-to-accordion layout and bidirect
 - [https://visjs.github.io/vis/](https://visjs.github.io/vis/)
 - [https://community.obsidian.md/plugins/code-notes](https://community.obsidian.md/plugins/code-notes)
 - [https://javawiz.net/](https://javawiz.net/)
-- [****](https://www.surajon.dev/awesome-vs-code-extensions-for-navigating-large-codebases)
+- [Awesome VS Code Extensions for Navigating Large Codebases](https://www.surajon.dev/awesome-vs-code-extensions-for-navigating-large-codebases)
+ - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+ - [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+ - [Documatic](https://marketplace.visualstudio.com/items?itemName=Documatic.documatic)
+ - [BlackBox](https://marketplace.visualstudio.com/items?itemName=Blackboxapp.blackbox)
+ - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 - [https://www.youtube.com/watch?v=649qbIkBd-I](https://www.youtube.com/watch?v=649qbIkBd-I)
 - [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
 
