@@ -68,12 +68,12 @@ Early concept and specification stage. Core AST-to-accordion layout and bidirect
 
 ## Benchmarking
 
-[https://www.etchpad.ai/](https://www.etchpad.ai/)
-[https://github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-[https://visjs.github.io/vis/](https://visjs.github.io/vis/)
-[https://community.obsidian.md/plugins/code-notes](https://community.obsidian.md/plugins/code-notes)
-[https://javawiz.net/](https://javawiz.net/)
-[****](https://www.surajon.dev/awesome-vs-code-extensions-for-navigating-large-codebases)
-[https://www.youtube.com/watch?v=649qbIkBd-I](https://www.youtube.com/watch?v=649qbIkBd-I)
-[https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
+- [https://www.etchpad.ai/](https://www.etchpad.ai/)
+- [https://github.com/Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+- [https://visjs.github.io/vis/](https://visjs.github.io/vis/)
+- [https://community.obsidian.md/plugins/code-notes](https://community.obsidian.md/plugins/code-notes)
+- [https://javawiz.net/](https://javawiz.net/)
+- [****](https://www.surajon.dev/awesome-vs-code-extensions-for-navigating-large-codebases)
+- [https://www.youtube.com/watch?v=649qbIkBd-I](https://www.youtube.com/watch?v=649qbIkBd-I)
+- [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify)
 
